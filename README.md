@@ -1,17 +1,20 @@
-# Hi, I'm Niouf 👋
+# 👋 Hi, I'm Niouf!
 
-I'm a developer focused on JavaScript and Node.js, and I'm currently learning C#.
+**JavaScript & Node.js developer · Currently learning C#**
 
-## Tech
+I enjoy building useful tools and creating custom Discord bots.
 
-- JavaScript
-- Node.js
-- C# (currently learning)
+## 🛠️ Tech stack
 
-## Commissions
+- 🟨 **JavaScript**
+- 🟩 **Node.js**
+- 🟪 **C#** — currently learning
 
-I take commissions for custom Node.js Discord bots. Message me on Discord to discuss an idea or ask for more information.
+## 🤖 Commissions
 
-## Connect
+I take commissions for custom Node.js Discord bots. Have an idea? Message me on Discord and let's talk.
 
-- Discord: `niouf_`
+## 💬 Connect
+
+**Discord:** `niouf_`
+
