@@ -2,7 +2,7 @@
 
 **JavaScript & Node.js developer · Currently learning C#**
 
-I enjoy building useful tools and creating custom Discord bots.
+I enjoy creating custom Discord bots and procrastinating.
 
 ## 🛠️ Tech stack
 
